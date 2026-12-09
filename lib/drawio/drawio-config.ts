@@ -57,6 +57,9 @@ export function getDrawioSrc(source: DrawioSource, dark: boolean): string {
     Object.assign(params, {
         spin: "0",
         libraries: source.libraries ? "1" : "0",
+        // The app draws from the chat; the shape library on the left is
+        // hidden by default (its toolbar button opens it again)
+        sidebar: "0",
         noSaveBtn: "1",
         noExitBtn: "1",
         saveAndExit: "0",
